@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kittipoom Nuansrion</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <div class="wrap">
+
+    <!-- ABOUT ME -->
+    <header class="about">
+      <div class="avatar-box">
+        <img src="img/avatar.jpg" alt="Kittipoom Nuansrion">
+      </div>
+
+      <div class="about-info">
+        <h1>Kittipoom Nuansrion <span>(OAK)</span></h1>
+        <div class="subtitle">Game Developer · Thailand</div>
+        <p class="about-text">
+          Game Design student seeking a gameplay and procedural systems internship.<br>
+          I mainly work with UE5 Blueprints, Unity C#, and HLSL.
+        </p>
+        <div class="links">
+          <a href="https://ilovespicyfriedchicken.itch.io/" target="_blank" rel="noopener">itch.io ↗</a>
+          <a href="https://github.com/notactuallyoak" target="_blank" rel="noopener">GitHub ↗</a>
+          <button type="button" id="copy-email-btn" data-email="">Email (Copy)</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- PROJECTS -->
+    <section>
+      <div class="section-bar">
+        <h2>Projects</h2>
+        <div class="filters">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="games">Games</button>
+          <button type="button" class="filter-btn" data-filter="tools">Tools</button>
+        </div>
+      </div>
+
+      <div class="grid">
+
+        <!-- (GAME) -->
+        <article class="card" data-cat="games">
+          <div class="thumb">
+            <img src="img/conehead.gif" alt="Project: Cone Head">
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <div class="card-title">Project: Cone Head</div>
+              <div class="card-year">2026</div>
+            </div>
+            <div class="card-sub">2-Person Team · University Project</div>
+            <ul class="card-desc">
+              <li>5 weapons with recoil mechanics</li>
+              <li>Enemy state AI &amp; combat encounters</li>
+              <li>Async level loading</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">UE 5.8</span>
+              <span class="tag">3D Shooter</span>
+              <span class="tag">PSX Style</span>
+            </div>
+            <div class="card-footer">
+              <a href="https://ilovespicyfriedchicken.itch.io/project-cone-head" target="_blank" rel="noopener">&gt; View on itch.io</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="games">
+          <div class="thumb">
+            <img src="img/atmc.gif" alt="Alien Took My Cow">
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <div class="card-title">Alien Took My Cow</div>
+              <div class="card-year">2026</div>
+            </div>
+            <div class="card-sub">2-Person Team · University Project</div>
+            <ul class="card-desc">
+              <li>Physics-based movement</li>
+              <li>4 Themes &amp; 8 Levels</li>
+              <li>Stage best-time records using JSON</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Unity 6.3</span>
+              <span class="tag">2D Platformer</span>
+              <span class="tag">Fast-Paced</span>
+            </div>
+            <div class="card-footer">
+              <a href="https://ilovespicyfriedchicken.itch.io/alien-took-my-cow" target="_blank" rel="noopener">&gt; View on itch.io</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="games">
+          <div class="thumb">
+            <img src="img/bhop.gif" alt="bhop.bsp (DEMO)">
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <div class="card-title">bhop.bsp (DEMO)</div>
+              <div class="card-year">2026</div>
+            </div>
+            <div class="card-sub">Solo Project · Prototype</div>
+            <ul class="card-desc">
+              <li>Quake/Source-style air-strafing &amp; ramp surfing physics</li>
+              <li>Custom movement system (overriding UE5 defaults)</li>
+              <li>Speedrun timer, checkpoints and noclip</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">UE 5.8</span>
+              <span class="tag">Movement Physics</span>
+              <span class="tag">Source-Style</span>
+            </div>
+            <div class="card-footer">
+              <a href="https://ilovespicyfriedchicken.itch.io/bhopbsp" target="_blank" rel="noopener">&gt; View on itch.io</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- <article class="card" data-cat="games">
+          <div class="thumb">
+            <img src="img/island.gif" alt="Procedural Survival Island">
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <div class="card-title">Procedural Survival Island</div>
+              <div class="card-year">2026</div>
+            </div>
+            <div class="card-sub">Solo Project · Prototype</div>
+            <ul class="card-desc">
+            <li>Seed-based island terrain generation using Perlin noise</li>
+              <li>Item inventory & hotbar System</li>
+              <li>Day/Night cycle lighting</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">UE 5.8</span>
+              <span class="tag">Survival</span>
+              <span class="tag">Procedural Generation</span>
+            </div>
+            <div class="card-footer">
+              <a href="https://ilovespicyfriedchicken.itch.io/" target="_blank" rel="noopener">&gt; View on itch.io</a>
+            </div>
+          </div>
+        </article> -->
+
+        <!-- (TOOL) -->
+        <article class="card" data-cat="tools">
+          <div class="thumb">
+            <img src="img/palettelab.gif" alt="PaletteLab">
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <div class="card-title">PaletteLab</div>
+              <div class="card-year">2026</div>
+            </div>
+            <div class="card-sub">Solo Project · Open-Source</div>
+            <ul class="card-desc">
+              <li>2–256 color texture quantization in PS1/retro workflows</li>
+              <li>Includes Floyd-Steinberg, Atkinson, and Bayer dithering</li>
+              <li>Real-time split-view comparison</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Tool</span>
+              <span class="tag">Image Processing</span>
+              <span class="tag">Dithering</span>
+            </div>
+            <div class="card-footer">
+              <a href="https://github.com/notactuallyoak/PaletteLab" target="_blank" rel="noopener">&gt; View on Github</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- SKILLS & EDUCATION -->
+    <section>
+      <div class="section-bar">
+        <h2>Skills &amp; Education</h2>
+      </div>
+      <table class="cv-table">
+        <tr>
+          <th>Engines</th>
+          <td>Unreal Engine 5 (Blueprints), Unity 6, GameMaker, Ren'Py</td>
+        </tr>
+        <tr>
+          <th>Languages</th>
+          <td>C#, HLSL, Python, Lua</td>
+        </tr>
+        <tr>
+          <th>Tools</th>
+          <td>Git / GitHub, Blender, Aseprite</td>
+        </tr>
+        <tr>
+          <th>Education</th>
+          <td>B.Sc. in Game Design, Silpakorn University (2024 – Present)</td>
+        </tr>
+      </table>
+    </section>
+
+    <footer>
+      <span>© 2026 Kittipoom Nuansrion (OAK). All rights reserved.</span>
+      <span>Hosted on GitHub Pages</span>
+    </footer>
+
+  </div>
+
+</body>
+
+</html>
