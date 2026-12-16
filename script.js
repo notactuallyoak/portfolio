@@ -23,7 +23,7 @@ const PROJECTS = {
       'fatass',
     systems: [
       'Movement controller featuring tiered run states, coyote time, jump buffering, and directional double-jump',
-      'Built a JSON save/load system tracking per-stage personal best times'
+      'Save/Load per-stage best times and persistent audio/video preferences via PlayerPrefs'
     ]
   },
 
