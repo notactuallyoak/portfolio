@@ -1,26 +1,26 @@
 // --- PROJECT DATA (Detail-page) ---
 const PROJECTS = {
   conehead: {
-    role: 'Gameplay Programmer & Technical Artist (UE5 Blueprints, Shaders)',
+    role: 'Gameplay Programmer & Game Design',
     linkLabel: 'Play on itch.io ↗',
     linkUrl: 'https://ilovespicyfriedchicken.itch.io/project-cone-head',
     overview:
-      'test test test overview here',
+      'A retro PSX-style 3D shooter built as a 2-person university project. I handled the gameplay systems in Blueprints and kept the visuals lightweight to match the old-school look',
     systems: [
-      '5 weapons with procedural recoil, ammo tracking, hitscan/projectile handling, and switch animations',
-      'Simple finite-state enemy behaviors for ranged and melee attack loops',
+      '5 weapons with procedural recoil, ammo tracking, hitscan/projectile shooting, and animations',
+      'Simple finite-state AI for ranged and melee enemies',
       'Async level loading for a faster, stutter-free experience',
-      'Limited object draw distance so meshes beyond the fog are not rendered',
-      'Only single texture sheets per level to keep draw calls and memory usage low',
+      'Shortened draw distance to skip meshes hidden behind the fog',
+      'One texture sheet per level to keep draw calls and memory low',
     ]
   },
 
   atmc: {
-    role: 'Gameplay & Systems Programmer (Unity 6.3 / C#)',
+    role: 'Gameplay & Systems Programmer',
     linkLabel: 'Play on itch.io ↗',
     linkUrl: 'https://ilovespicyfriedchicken.itch.io/alien-took-my-cow',
     overview:
-      'fatass',
+      'A fast-paced 2D platformer built as a 2-person university project, with 4 themes and 8 levels focused on speed and crisp movement',
     systems: [
       'Movement controller featuring tiered run states, coyote time, jump buffering, and directional double-jump',
       'Save/Load per-stage best times and persistent audio/video preferences via PlayerPrefs'
@@ -28,29 +28,29 @@ const PROJECTS = {
   },
 
   bhop: {
-    role: 'Solo Developer (Unreal Engine 5.8 Blueprints)',
+    role: 'Gameplay & Systems Programmer',
     linkLabel: 'Play on itch.io ↗',
     linkUrl: 'https://ilovespicyfriedchicken.itch.io/bhopbsp',
     overview:
-      'A Quake/Source-inspired bhop and surf game built from scratch in UE 5.8 Blueprints with custom air-strafe and ramp surfing',
+      'A solo prototype recreating Quake/Source-style bhop and surf movement from scratch in UE 5.8 Blueprints',
     systems: [
-      'Override Unreal\'s default CharacterMovement air-clamping to implement wish-direction projection, ground friction, and uncapped air-strafe velocity gain',
-      'Surf ramp physics, handled steep-slope velocity redirection so players smoothly glide along angled surf wedges without losing horizontal momentum',
-      'mm\:ss\:ms split timer, start/finish trigger locks, checkpoint respawns, noclip toggle, and live speedometer / WASD input hud'
+      'Override Unreal\'s default CharacterMovement air-clamping to add wish-direction projection, ground friction, and uncapped air-strafe speed',
+      'Custom surf ramp handling so you glide along angled ramps without losing horizontal speed',
+      'Speedrun timer (mm:ss:ms), start/finish triggers, checkpoints, noclip toggle, speedometer, and WASD input display'
     ]
   },
 
   palettelab: {
-    role: 'Solo Developer (Rust / egui)',
+    role: 'Solo Developer',
     linkLabel: 'View on GitHub ↗',
     linkUrl: 'https://github.com/notactuallyoak/PaletteLab',
     overview:
-      'A standalone Rust desktop utility for real-time texture quantization and dithering, built to speed up PS1/low-poly asset pipelines',
+      'A standalone desktop tool for reducing image colors and adding dithering, built to speed up PS1/low-poly asset pipelines',
     systems: [
-      'Generates 2–256 color palettes via Median-Cut quantization and maps pixels with a parallelized 32×32×32 3D LUT',
-      'Supports uniform quantization, Floyd–Steinberg, Atkinsonm, and 4×4 Bayer ordered dithering',
-      'Runs processing on a cancellable background worker thread to keep the UI responsive at ~18 MB RAM usage',
-      'Interactive draggable Before/After split-view comparison with PNG, WebP, and JPEG export'
+      '2–256 color palette generation with Median-Cut and a parallel 32×32×32 3D LUT',
+      'Supports uniform quantization, Floyd–Steinberg, Atkinson, and 4×4 Bayer dithering',
+      'Background worker thread (cancellable) to keep the UI responsive at ~18 MB RAM',
+      'Draggable before/after split view with PNG, WebP, and JPEG export'
     ]
   }
 };
